@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: DerpFest AOSP
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Whether device has a dual-cell battery architecture -->
+    <bool name="config_hasDualCellBattery">true</bool>
+
+    <!-- Whether OEM fast charge voltage and wattage should be doubled in software
+         (e.g., on legacy kernels where the battery fuel gauge only reports single-cell voltage) -->
+    <bool name="config_shouldDoubleFastChargeVoltage">true</bool>
+</resources>
